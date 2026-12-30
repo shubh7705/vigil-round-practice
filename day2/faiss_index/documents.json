@@ -1,0 +1,18 @@
+{
+    "5bf34b696fc7d372f6e253c92370ee4c6901de653023e83b3df606353eaca55b": {
+        "file_name": "test.txt",
+        "path": "C:\\Users\\shubh\\OneDrive\\Desktop\\vigil machine round\\day2\\test.txt",
+        "chunk_ids": [
+            "C:\\Users\\shubh\\OneDrive\\Desktop\\vigil machine round\\day2\\test.txt-0",
+            "C:\\Users\\shubh\\OneDrive\\Desktop\\vigil machine round\\day2\\test.txt-1",
+            "C:\\Users\\shubh\\OneDrive\\Desktop\\vigil machine round\\day2\\test.txt-2",
+            "C:\\Users\\shubh\\OneDrive\\Desktop\\vigil machine round\\day2\\test.txt-3",
+            "C:\\Users\\shubh\\OneDrive\\Desktop\\vigil machine round\\day2\\test.txt-4",
+            "C:\\Users\\shubh\\OneDrive\\Desktop\\vigil machine round\\day2\\test.txt-5",
+            "C:\\Users\\shubh\\OneDrive\\Desktop\\vigil machine round\\day2\\test.txt-6",
+            "C:\\Users\\shubh\\OneDrive\\Desktop\\vigil machine round\\day2\\test.txt-7",
+            "C:\\Users\\shubh\\OneDrive\\Desktop\\vigil machine round\\day2\\test.txt-8"
+        ],
+        "total_chunks": 9
+    }
+}
